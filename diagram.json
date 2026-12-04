@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "author": "Ali Jibril",
+  "author": "Idris Jibril",
   "editor": "wokwi",
   "parts": [
     { "type": "wokwi-breadboard-half", "id": "bb1", "top": -3, "left": 60.4, "attrs": {} },
